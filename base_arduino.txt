@@ -1,0 +1,1268 @@
+Humidité: 15.00 %	Température: 30.20 *C
+Humidité: 15.00 %	Température: 30.10 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.80 *C
+Humidité: 16.00 %	Température: 29.50 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.30 *C
+Humidité: 16.00 %	Température: 29.20 *C
+Humidité: 16.00 %	Température: 29.10 *C
+Humidité: 16.00 %	Température: 29.00 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.90 *C
+Humidité: 16.00 %	Température: 28.80 *C
+Humidité: 16.00 %	Température: 28.80 *C
+Humidité: 16.00 %	Température: 28.80 *C
+Humidité: 16.00 %	Température: 28.70 *C
+Humidité: 16.00 %	Température: 28.60 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 16.00 %	Température: 28.50 *C
+Humidité: 17.00 %	Température: 32.30 *C
+Humidité: 17.00 %	Température: 32.30 *C
+Humidité: 17.00 %	Température: 32.30 *C
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 1196 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 1196 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 122 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 108 cm
+Distance: 108 cm
+Distance: 93 cm
+Distance: 87 cm
+Distance: 82 cm
+Distance: 86 cm
+Distance: 116 cm
+Distance: 114 cm
+Distance: 120 cm
+Distance: 123 cm
+Distance: 131 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 1197 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 1196 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 71 cm
+Distance: 72 cm
+Distance: 73 cm
+Distance: 74 cm
+Distance: 78 cm
+Distance: 78 cm
+Distance: 79 cm
+Distance: 85 cm
+Distance: 88 cm
+Distance: 94 cm
+Distance: 115 cm
+Distance: 102 cm
+Distance: 108 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 1197 cm
+Distance: 232 cm
+Distance: 233 cm
+Distance: 233 cm
+Distance: 234 cm
+Distance: 232 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 231 cm
+Distance: 231 cm
+Distance: 232 cm
+Distance: 227 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 231 cm
+Distance: 232 cm
+Distance: 232 cm
+Distance: 233 cm
+Distance: 233 cm
+Distance: 233 cm
+Distance: 233 cm
+Distance: 232 cm
+Distance: 233 cm
+Distance: 232 cm
+Distance: 232 cm
+Distance: 233 cm
+Distance: 232 cm
+Distance: 230 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 227 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 226 cm
+Distance: 225 cm
+Distance: 227 cm
+Distance: 226 cm
+Distance: 226 cm
+Distance: 227 cm
+Distance: 227 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
+Distance: 225 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 223 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 224 cm
+Distance: 225 cm
